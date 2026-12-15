@@ -8,8 +8,7 @@ for f in os.listdir('/input'):
    p,d=Q[h];h+=1;c=p%C
    if p==E:break
    for e in C,-C,c<C-1,-(c>0):
-    q=p+e
-    if 0<=q<len(g)and'#'<g[q]:g[q]='#';Q.append((q,d+1))
+    if 0<=p+e<len(g)and'#'<g[p+e]:g[p+e]='#';Q.append((p+e,d+1))
   else:d=-1
   A+=f'{d}\n'
  open('/output/'+f[:-2]+'out','w').write(A)
